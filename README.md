@@ -30,6 +30,8 @@ python manage.py migrate
 python manage.py runserver
 ```
 
+`migrate` crea una base de datos SQLite nueva y vacía; el archivo `db.sqlite3` no se incluye en el repositorio.
+
 Luego abre `http://127.0.0.1:8000` en el navegador.
 
 ## 👥 Equipo
