@@ -37,8 +37,8 @@ Luego abre `http://127.0.0.1:8000` en el navegador.
 Proyecto desarrollado en conjunto por:
 
 - Sebastián Delso
-- [Nombre compañero/a 1]
-- [Nombre compañero/a 2]
+- Chris Bugman
+- Fernando Calderon
 
 ---
 
